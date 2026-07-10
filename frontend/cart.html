@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shopping Cart | ShopEasy</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<div class="logo">
+
+<h1>🛒 ShopEasy</h1>
+
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="products.html">Products</a>
+
+<a href="cart.html">Cart</a>
+
+<a href="login.html">Login</a>
+
+<a href="register.html">Register</a>
+
+</nav>
+
+</header>
+
+<!-- ================= PAGE TITLE ================= -->
+
+<section class="hero">
+
+<h1>Shopping Cart</h1>
+
+<p>
+
+Review your products before placing the order.
+
+</p>
+
+</section>
+
+<!-- ================= CART ================= -->
+
+<section class="cart-container">
+
+<div id="cart-items">
+
+<!-- Cart Items Loaded Here -->
+
+</div>
+
+<div class="cart-summary">
+
+<h2>Order Summary</h2>
+
+<hr>
+
+<p id="total-price">
+
+₹0
+
+</p>
+
+<button
+class="checkout-btn"
+onclick="checkout()">
+
+Proceed To Checkout
+
+</button>
+
+<button
+class="clear-btn"
+onclick="clearCart()">
+
+Clear Cart
+
+</button>
+
+<a href="products.html">
+
+<button
+style="width:100%;
+margin-top:15px;
+padding:12px;
+background:#0d6efd;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;">
+
+Continue Shopping
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>ShopEasy</h2>
+
+<p>
+
+Safe • Secure • Fast Shopping
+
+</p>
+
+<p>
+
+© 2026 ShopEasy
+
+</p>
+
+</footer>
+
+<script src="cart.js"></script>
+
+</body>
+
+</html>
